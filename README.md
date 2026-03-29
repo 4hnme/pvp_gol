@@ -1,4 +1,4 @@
-# PvP Game of Live
+# PvP Game of Life
 
 A PvP-oriented implementation of Conway's Game of Life written in Odin using Raylib. Two players place their initial cells and watch them compete for dominance on the grid.
 
